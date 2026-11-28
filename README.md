@@ -1,5 +1,5 @@
 
-# Hi, I'm Shu Ming 
+# Hi, I'm Shu Ming!
 
 **Materials Engineering Undergraduate | Engineering Projects**
 
